@@ -14,7 +14,10 @@ from langgraph.graph import StateGraph, END
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage
 import operator
+from dotenv import load_dotenv
 
+# Load environment variables from .env file
+load_dotenv()
 
 # Define the state schema
 class AgentState(TypedDict):
